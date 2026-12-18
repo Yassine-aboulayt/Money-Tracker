@@ -87,3 +87,7 @@ SELECT
 SELECT COUNT(*) FROM transactions;
 
 SELECT AVG(amount) FROM transactions WHERE type = 'expense';
+
+SELECT MAX(amount) FROM transactions WHERE type = 'expense';
+
+SELECT MIN(amount) FROM transactions WHERE type = 'expense';
