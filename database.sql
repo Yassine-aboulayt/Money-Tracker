@@ -58,3 +58,8 @@ SELECT * FROM transactions;
 SELECT * FROM transactions WHERE type = 'income';
 
 SELECT * FROM transactions WHERE type = 'expense';
+
+SELECT * FROM transactions WHERE amount > 500;
+
+SELECT * FROM transactions
+WHERE transaction_date BETWEEN '2026-02-01' AND '2026-02-28';
