@@ -91,3 +91,11 @@ SELECT AVG(amount) FROM transactions WHERE type = 'expense';
 SELECT MAX(amount) FROM transactions WHERE type = 'expense';
 
 SELECT MIN(amount) FROM transactions WHERE type = 'expense';
+
+SELECT SUM(amount) FROM transactions
+WHERE type = 'expense'
+AND transaction_date BETWEEN '2026-03-01' AND '2026-03-31';
+
+SELECT SUM(amount) FROM transactions
+WHERE type = 'income'
+AND transaction_date BETWEEN '2026-03-01' AND '2026-03-31';
