@@ -46,3 +46,6 @@ VALUES
 
 SELECT * FROM transactions;
 
+SELECT * FROM transactions WHERE id = 4;
+UPDATE transactions SET amount = 170.00 WHERE id = 4;
+SELECT * FROM transactions WHERE id = 4;
