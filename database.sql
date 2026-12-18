@@ -71,3 +71,7 @@ SELECT * FROM transactions WHERE description LIKE '%abonnement%';
 SELECT * FROM transactions ORDER BY transaction_date;
 
 SELECT * FROM transactions ORDER BY amount DESC;
+
+SELECT * FROM transactions ORDER BY amount DESC LIMIT 5;
+
+SELECT * FROM transactions ORDER BY id DESC LIMIT 10;
