@@ -63,3 +63,7 @@ SELECT * FROM transactions WHERE amount > 500;
 
 SELECT * FROM transactions
 WHERE transaction_date BETWEEN '2026-02-01' AND '2026-02-28';
+
+SELECT * FROM transactions WHERE category_id = 1;
+
+SELECT * FROM transactions WHERE description LIKE '%abonnement%';
