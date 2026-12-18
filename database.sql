@@ -75,3 +75,11 @@ SELECT * FROM transactions ORDER BY amount DESC;
 SELECT * FROM transactions ORDER BY amount DESC LIMIT 5;
 
 SELECT * FROM transactions ORDER BY id DESC LIMIT 10;
+
+SELECT SUM(amount) FROM transactions WHERE type = 'income';
+
+SELECT SUM(amount) FROM transactions WHERE type = 'expense';
+
+SELECT
+    (SELECT SUM(amount) FROM transactions WHERE type = 'income') -
+    (SELECT SUM(amount) FROM transactions WHERE type = 'expense') AS solde;
