@@ -52,3 +52,9 @@ SELECT * FROM transactions WHERE id = 4;
 
 DELETE FROM transactions WHERE id = 6;
 SELECT COUNT(*) FROM transactions;
+
+SELECT * FROM transactions;
+
+SELECT * FROM transactions WHERE type = 'income';
+
+SELECT * FROM transactions WHERE type = 'expense';
