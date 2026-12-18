@@ -83,3 +83,7 @@ SELECT SUM(amount) FROM transactions WHERE type = 'expense';
 SELECT
     (SELECT SUM(amount) FROM transactions WHERE type = 'income') -
     (SELECT SUM(amount) FROM transactions WHERE type = 'expense') AS solde;
+
+SELECT COUNT(*) FROM transactions;
+
+SELECT AVG(amount) FROM transactions WHERE type = 'expense';
